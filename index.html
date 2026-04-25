@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cat Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+  <h1>Cat Care!</h1>
+
+  <div id="mood">😺</div>
+
+  <p class="points">Points: <span id="points">0</span></p>
+
+  <div class="bar">
+  <div id="progress"></div>
+</div>
+<div id="mood"></div>
+
+  <button onclick="feedCat()">Feed</button>
+  <button onclick="playCat()">Play</button>
+  <button onclick="resetPoints()">Reset</button>
+  <button onclick="getTip()">Tip</button>
+
+  <p id="tip"></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
